@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:georss="http://www.georss.org/georss"
+  xmlns:gratitude="https://example.org/gratitude/0.1">
+  <channel>
+    <title>Ryan's Community Gratitudes</title>
+    <link>https://gratitude.ryanjacobs.com/</link>
+    <description>One public gratitude for my community, most days.</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 30 Nov 2026 17:27:53 -0500</lastBuildDate>
+    <atom:link href="https://gratitude.ryanjacobs.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <gratitude:feedId>urn:uuid:4185b2db-f523-45ed-b011-f170547fa013</gratitude:feedId>
+    <gratitude:license>CC BY 4.0</gratitude:license>
+    <item>
+      <title>Quarry Pointe</title>
+      <description>I am grateful today for our home church at Veritas. The staff and community have really been helpful to us when we found ourselves looking for a new church home and just before the pandemic which really was not great timing with respect to finding a new home. However, by God’s grace, we were able to find this new home relatively quickly and have been richly blessed by it. Praise God!</description>
+      <pubDate>Sun, 29 Nov 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="false">urn:uuid:9b356169-0e9f-59df-bbc6-d164b527bef1</guid>
+      <gratitude:date>2026-11-29</gratitude:date>
+      <gratitude:visibility>public</gratitude:visibility>
+      <gratitude:scope>community</gratitude:scope>
+      <gratitude:place>Quarry Pointe</gratitude:place>
+      <gratitude:locality>Columbus</gratitude:locality>
+      <gratitude:region>Ohio</gratitude:region>
+    </item>
+    <item>
+      <title>Quarry Pointe</title>
+      <description>I am thankful for all of the local media that host radio shows, interviews and share local stories about The Game. It is a wonderful tradition and is fun to hear both old and new anecdotes that adds to the entertainment.</description>
+      <pubDate>Sat, 28 Nov 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="false">urn:uuid:3fd0a794-c85f-5748-9a91-fe2456cc644a</guid>
+      <gratitude:date>2026-11-28</gratitude:date>
+      <gratitude:visibility>public</gratitude:visibility>
+      <gratitude:scope>community</gratitude:scope>
+      <gratitude:place>Quarry Pointe</gratitude:place>
+      <gratitude:locality>Columbus</gratitude:locality>
+      <gratitude:region>Ohio</gratitude:region>
+    </item>
+    <item>
+      <title>Quarry Pointe</title>
+      <description>As I was driving today, I saw a vehicle that was crashed in a part of the road that made visibility of it challenging.  There were two individuals that I believe were part of a metro park crew helping to direct traffic around it. It wasn’t great weather to be standing out in so I appreciate their efforts to serve.</description>
+      <pubDate>Fri, 27 Nov 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="false">urn:uuid:b1434ee1-97c7-530e-a051-38818a2e6c46</guid>
+      <gratitude:date>2026-11-27</gratitude:date>
+      <gratitude:visibility>public</gratitude:visibility>
+      <gratitude:scope>community</gratitude:scope>
+      <gratitude:place>Quarry Pointe</gratitude:place>
+      <gratitude:locality>Columbus</gratitude:locality>
+      <gratitude:region>Ohio</gratitude:region>
+    </item>
+    <item>
+      <title>Quarry Pointe</title>
+      <description>Awesome neighbors. Everyone here is so friendly but not bothersome if that makes any sense. We look after each other and it is neat that there are so many long time residents here.</description>
+      <pubDate>Thu, 26 Nov 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="false">urn:uuid:02c265ef-e354-5690-8f79-e30e05a32329</guid>
+      <gratitude:date>2026-11-26</gratitude:date>
+      <gratitude:visibility>public</gratitude:visibility>
+      <gratitude:scope>community</gratitude:scope>
+      <gratitude:place>Quarry Pointe</gratitude:place>
+      <gratitude:locality>Columbus</gratitude:locality>
+      <gratitude:region>Ohio</gratitude:region>
+    </item>
+    <item>
+      <title>Quarry Pointe</title>
+      <description>The Hilliard City Schools are really helping our children learn exceptional things. With both of our girls participating in string orchestra, we have been blown away by just how much our girls have grown in their playing ability and to hear them make such beautiful music in the orchestra. From 6th grade to senior year, there is a continuity in teaching that really shows. I appreciate all that the music teachers do and for the school supporting it. It truly is a blessing.</description>
+      <pubDate>Wed, 25 Nov 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="false">urn:uuid:fde7d4a1-a04f-54d0-bf6d-10238be9f90f</guid>
+      <gratitude:date>2026-11-25</gratitude:date>
+      <gratitude:visibility>public</gratitude:visibility>
+      <gratitude:scope>community</gratitude:scope>
+      <gratitude:place>Quarry Pointe</gratitude:place>
+      <gratitude:locality>Columbus</gratitude:locality>
+      <gratitude:region>Ohio</gratitude:region>
+    </item>
+    <item>
+      <title>Quarry Pointe</title>
+      <description>As I walked around my neighborhood today I was thinking about how much we enjoy living in Quarry Pointe. Our neighbors are nice and for that we feel so blessed.</description>
+      <pubDate>Tue, 24 Nov 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="false">urn:uuid:cf0595ed-0294-5d9e-bb9b-ea8d2c07fdef</guid>
+      <gratitude:date>2026-11-24</gratitude:date>
+      <gratitude:visibility>public</gratitude:visibility>
+      <gratitude:scope>community</gratitude:scope>
+      <gratitude:place>Quarry Pointe</gratitude:place>
+      <gratitude:locality>Columbus</gratitude:locality>
+      <gratitude:region>OH</gratitude:region>
+      <gratitude:country>US</gratitude:country>
+    </item>
+  </channel>
+</rss>
