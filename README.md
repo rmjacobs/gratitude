@@ -77,11 +77,8 @@ Save (commit) — your feed is updated. Newest first, that's all there is
 to it.
 
 Optional, whenever you're ready: point a subdomain of your own domain at it
-(a single CNAME record, like this feed does), and add your neighborhood or
+(a single CNAME record, like this feed does), and optionally add your neighborhood or
 city to an item with `gratitude:place`, `gratitude:locality`,
 `gratitude:region`, and `gratitude:country` — only if you want to be found
-by place. Coarse is kind: a neighborhood or town, never an address.
-
-One rule above all: \*\*only put in the file what you want the world to
-read.\*\* The feed is public by design — that's its gift. Keep everything
-else in your journal, where it belongs.
+by place. I do not recommend adding your home address. The reason for the field is to enable
+another application to plot gratitude geographically.
