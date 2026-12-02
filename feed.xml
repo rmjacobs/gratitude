@@ -8,7 +8,7 @@
     <link>https://gratitude.ryanjacobs.com/</link>
     <description>One public gratitude for my community, most days.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:37:46 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 20:09:46 -0500</lastBuildDate>
     <atom:link href="https://gratitude.ryanjacobs.com/feed.xml" rel="self" type="application/rss+xml"/>
     <gratitude:feedId>urn:uuid:4185b2db-f523-45ed-b011-f170547fa013</gratitude:feedId>
     <gratitude:license>CC BY 4.0</gratitude:license>
@@ -37,8 +37,8 @@
       <gratitude:region>Ohio</gratitude:region>
     </item>
     <item>
-      <title>As I was driving today, I saw a vehicle that was crashed in a part…</title>
-      <description>As I was driving today, I saw a vehicle that was crashed in a part of the road that made visibility of it challenging.  There were two individuals that I believe were part of a metro park crew helping to direct traffic around it. It wasn’t great weather to be standing out in so I appreciate their efforts to serve.</description>
+      <title>I am thankful for all of the local media that host radio shows,…</title>
+      <description>I am thankful for all of the local media that host radio shows, interviews and share local stories about The Game. It is a wonderful tradition and is fun to hear both old and new anecdotes that adds to the entertainment.</description>
       <pubDate>Sat, 28 Nov 2026 07:00:00 -0500</pubDate>
       <guid isPermaLink="false">urn:uuid:3fd0a794-c85f-5748-9a91-fe2456cc644a</guid>
       <gratitude:date>2026-11-28</gratitude:date>
@@ -49,8 +49,8 @@
       <gratitude:region>Ohio</gratitude:region>
     </item>
     <item>
-      <title>I am thankful for all of the local media that host radio shows,…</title>
-      <description>I am thankful for all of the local media that host radio shows, interviews and share local stories about The Game. It is a wonderful tradition and is fun to hear both old and new anecdotes that adds to the entertainment.</description>
+      <title>As I was driving today, I saw a vehicle that was crashed in a part…</title>
+      <description>As I was driving today, I saw a vehicle that was crashed in a part of the road that made visibility of it challenging.  There were two individuals that I believe were part of a metro park crew helping to direct traffic around it. It wasn’t great weather to be standing out in so I appreciate their efforts to serve.</description>
       <pubDate>Fri, 27 Nov 2026 07:00:00 -0500</pubDate>
       <guid isPermaLink="false">urn:uuid:b1434ee1-97c7-530e-a051-38818a2e6c46</guid>
       <gratitude:date>2026-11-27</gratitude:date>
@@ -80,6 +80,9 @@
       <gratitude:date>2026-11-25</gratitude:date>
       <gratitude:visibility>public</gratitude:visibility>
       <gratitude:scope>community</gratitude:scope>
+      <gratitude:place>Quarry Pointe</gratitude:place>
+      <gratitude:locality>Columbus</gratitude:locality>
+      <gratitude:region>Ohio</gratitude:region>
     </item>
     <item>
       <title>As I walked around my neighborhood today I was thinking about how…</title>
