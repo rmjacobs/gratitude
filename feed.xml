@@ -8,7 +8,7 @@
     <link>https://gratitude.ryanjacobs.com/</link>
     <description>One public gratitude for my community, most days.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:07:50 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:37:46 -0500</lastBuildDate>
     <atom:link href="https://gratitude.ryanjacobs.com/feed.xml" rel="self" type="application/rss+xml"/>
     <gratitude:feedId>urn:uuid:4185b2db-f523-45ed-b011-f170547fa013</gratitude:feedId>
     <gratitude:license>CC BY 4.0</gratitude:license>
@@ -80,9 +80,6 @@
       <gratitude:date>2026-11-25</gratitude:date>
       <gratitude:visibility>public</gratitude:visibility>
       <gratitude:scope>community</gratitude:scope>
-      <gratitude:place>Quarry Pointe</gratitude:place>
-      <gratitude:locality>Columbus</gratitude:locality>
-      <gratitude:region>Ohio</gratitude:region>
     </item>
     <item>
       <title>As I walked around my neighborhood today I was thinking about how…</title>
