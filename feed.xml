@@ -8,10 +8,22 @@
     <link>https://gratitude.ryanjacobs.com/</link>
     <description>One public gratitude for my community, most days.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:51:57 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:07:24 -0500</lastBuildDate>
     <atom:link href="https://gratitude.ryanjacobs.com/feed.xml" rel="self" type="application/rss+xml"/>
     <gratitude:feedId>urn:uuid:4185b2db-f523-45ed-b011-f170547fa013</gratitude:feedId>
     <gratitude:license>CC BY 4.0</gratitude:license>
+    <item>
+      <title>Bears Bagels</title>
+      <description>I love to support local business when they are deserving. And Bear’s Bagels in Hilliard is worth supporting. If you have never been there before, it is the type of place where people are often lined up outside before opening. The quality of the bagels are excellent, but as important and maybe more so is that they are always so service minded and I can tell they care about serving their community.</description>
+      <pubDate>Wed, 02 Dec 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="false">urn:uuid:32a152ed-f19e-5dea-b725-86a29f15b5d5</guid>
+      <gratitude:date>2026-12-02</gratitude:date>
+      <gratitude:visibility>public</gratitude:visibility>
+      <gratitude:scope>community</gratitude:scope>
+      <gratitude:place>Quarry Pointe</gratitude:place>
+      <gratitude:locality>Columbus</gratitude:locality>
+      <gratitude:region>Ohio</gratitude:region>
+    </item>
     <item>
       <title>Road And Line Crews</title>
       <description>Over the past month or so, there have been many occasions when I am driving that traffic has been reduced to one lane. I will be honest — my initial reaction is often one of frustration — I need to get somewhere! However, I think back to the storms we had back in August and how so many of our friends in the area lost power for multiple days. Trimming trees helps prevent more of these outages in the future. I gather that their work is largely unappreciated — so I am appreciating them here.</description>
