@@ -82,3 +82,37 @@ city to an item with `gratitude:place`, `gratitude:locality`,
 `gratitude:region`, and `gratitude:country` — only if you want to be found
 by place. I do not recommend adding your home address. The reason for the field is to enable
 another application to plot gratitude geographically.
+
+## Build your own with Muse
+
+If you use Muse, you don't have to build any of this by hand. Paste the
+prompt below into your own Muse and it can create a journal and feed like
+this one for you — private by default, with only the community gratitude
+shared:
+
+```text
+Create a Daily Gratitude Journal for me as a Space, and set it up to refresh every morning at 5am my time.
+
+Each day should have:
+- A Bible verse for the day (World English Bible, with the source linked)
+- Three things I'm grateful for today
+- What made today good
+- One thing I'm looking forward to
+- A separate section: "One thing I'm grateful for in my community" — mark this one clearly as Public / Shareable, and mark everything else Private
+
+Requirements:
+- Entries save by date, with a history list, entry count, and streak
+- Every entry records when it was first saved and when it was last edited, and those timestamps are included in exports — don't backfill times for old entries
+- Export entries as JSON and import them back (accept your own format; importing a blank field should never erase existing writing). The export button must actually work on iPhone/iPad Safari: after preparing the export, show a tappable "Save or share the file" step (share sheet / Save to Files where supported, normal download on desktop) plus a Copy JSON fallback — don't rely on a programmatic download click, which Safari silently drops
+- Let me set an optional default location (place / city / state / country) that pre-fills visibly on each new day's community entry; I can edit or clear it for that day only, and changing the default never rewrites saved days
+- An optional title field on the community entry
+- No character limit that gets in the way of writing the community entry
+
+Then, as a second step, publish ONLY the community gratitude as an RSS 2.0 feed:
+- The feed is a projection of the journal: private fields and the verse never appear in it, not even as metadata
+- An entry publishes only if its community text is non-empty and marked public — fail closed on any doubt, duplicate dates, or duplicate text across dates
+- Use a stable feed ID and deterministic GUIDs from the entry date, newest first, most recent 50 items
+- Location is optional and opt-in only — never infer it
+- Item title: my title if I gave one, otherwise the first sentence of the text
+- Publish to a static host (e.g. GitHub Pages) as a single feed.xml, version-controlled so any publish can be reverted, and check every 15 minutes for new entries or corrections to already-published entries
+```
