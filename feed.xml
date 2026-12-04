@@ -8,10 +8,22 @@
     <link>https://gratitude.ryanjacobs.com/</link>
     <description>One public gratitude for my community, most days.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:07:24 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:08:28 -0500</lastBuildDate>
     <atom:link href="https://gratitude.ryanjacobs.com/feed.xml" rel="self" type="application/rss+xml"/>
     <gratitude:feedId>urn:uuid:4185b2db-f523-45ed-b011-f170547fa013</gratitude:feedId>
     <gratitude:license>CC BY 4.0</gratitude:license>
+    <item>
+      <title>Cycling Community</title>
+      <description>I love cycling — being on my bike is one of my favorite things to do. I sometimes will pray ‘Give us this day our daily bread, and if it be your will, a chance to ride’. It is December in Ohio and that usually means cyclists here prepare to ride on a trainer in their indoor ‘pain-caves’. While I am grateful to have an indoor trainer with virtual riding apps to make things more interesting, it just isn’t the same as being outside. Today, it got into the high fifties and it worked out that I was able to ride outside. Apart from the fresh air and the beauty, maybe the highlight was crossing paths with another cyclist that I often ride with.</description>
+      <pubDate>Thu, 03 Dec 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="false">urn:uuid:6f872771-9461-57da-9ace-3760d9a3c5de</guid>
+      <gratitude:date>2026-12-03</gratitude:date>
+      <gratitude:visibility>public</gratitude:visibility>
+      <gratitude:scope>community</gratitude:scope>
+      <gratitude:place>Quarry Pointe</gratitude:place>
+      <gratitude:locality>Columbus</gratitude:locality>
+      <gratitude:region>Ohio</gratitude:region>
+    </item>
     <item>
       <title>Bears Bagels</title>
       <description>I love to support local business when they are deserving. And Bear’s Bagels in Hilliard is worth supporting. If you have never been there before, it is the type of place where people are often lined up outside before opening. The quality of the bagels are excellent, but as important and maybe more so is that they are always so service minded and I can tell they care about serving their community.</description>
