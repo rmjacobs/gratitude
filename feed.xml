@@ -8,10 +8,22 @@
     <link>https://gratitude.ryanjacobs.com/</link>
     <description>One public gratitude for my community, most days.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 19:23:35 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 19:09:56 -0500</lastBuildDate>
     <atom:link href="https://gratitude.ryanjacobs.com/feed.xml" rel="self" type="application/rss+xml"/>
     <gratitude:feedId>urn:uuid:4185b2db-f523-45ed-b011-f170547fa013</gratitude:feedId>
     <gratitude:license>CC BY 4.0</gratitude:license>
+    <item>
+      <title>Emergency Medical Staff</title>
+      <description>December. Ohio. 60 plus degrees and by God’s grace, I was able to ride outside today. I had a great time, but I think there were at least three separate times that I witnessed firetrucks and ambulances with the sirens on going to a situation I will never know about, but to help someone in need. I have never done that kind of work, but apart from the physical demands, I imagine that they see things that are not easy to stomach. I am grateful that there are people who can do this, it is an important part of our community.</description>
+      <pubDate>Sat, 05 Dec 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="false">urn:uuid:e88fbee6-d647-5cd2-a45a-6e41b6a25699</guid>
+      <gratitude:date>2026-12-05</gratitude:date>
+      <gratitude:visibility>public</gratitude:visibility>
+      <gratitude:scope>community</gratitude:scope>
+      <gratitude:place>Quarry Pointe</gratitude:place>
+      <gratitude:locality>Columbus</gratitude:locality>
+      <gratitude:region>Ohio</gratitude:region>
+    </item>
     <item>
       <title>Friends of Madison County Parks and Trails</title>
       <description>Rebecca and I received a mailing from Friends of Madison County Parks and Trails (FMCPT) : https://fmcpt.com/
