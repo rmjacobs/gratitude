@@ -8,10 +8,22 @@
     <link>https://gratitude.ryanjacobs.com/</link>
     <description>One public gratitude for my community, most days.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 19:07:19 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:26:32 -0500</lastBuildDate>
     <atom:link href="https://gratitude.ryanjacobs.com/feed.xml" rel="self" type="application/rss+xml"/>
     <gratitude:feedId>urn:uuid:4185b2db-f523-45ed-b011-f170547fa013</gratitude:feedId>
     <gratitude:license>CC BY 4.0</gratitude:license>
+    <item>
+      <title>We Get To Do This</title>
+      <description>I am so grateful to have found the podcast ‘We Get To Do This’ (WGTD). It is a welcome break from so much of the noise our world throws at us. In fact, listening to the show was part of the inspiration for me creating this public gratitude feed. Even though they aren’t part of my local community, they have become part of my digital community. Check them out at https://www.wgtdt.com/</description>
+      <pubDate>Mon, 07 Dec 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="false">urn:uuid:67d6e73c-6874-5f3d-8436-a9e19dafd0c5</guid>
+      <gratitude:date>2026-12-07</gratitude:date>
+      <gratitude:visibility>public</gratitude:visibility>
+      <gratitude:scope>community</gratitude:scope>
+      <gratitude:place>Quarry Pointe</gratitude:place>
+      <gratitude:locality>Columbus</gratitude:locality>
+      <gratitude:region>Ohio</gratitude:region>
+    </item>
     <item>
       <title>Skate America</title>
       <description>I am so grateful for having access to a skating rink that is pretty close by and accessible. I don’t skate myself, but my daughter is really into it and this has proven to be a great place for her to go where she has a lot of fun and even sometimes is able to skate with a friend from cross country.</description>
