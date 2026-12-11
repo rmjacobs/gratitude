@@ -8,10 +8,22 @@
     <link>https://gratitude.ryanjacobs.com/</link>
     <description>One public gratitude for my community, most days.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:54:06 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 23:13:45 -0500</lastBuildDate>
     <atom:link href="https://gratitude.ryanjacobs.com/feed.xml" rel="self" type="application/rss+xml"/>
     <gratitude:feedId>urn:uuid:4185b2db-f523-45ed-b011-f170547fa013</gratitude:feedId>
     <gratitude:license>CC BY 4.0</gratitude:license>
+    <item>
+      <title>Hilliard Davidson Orchestra</title>
+      <description>Tonight, my wife and I once again were treated to some really awesome music at the Hilliard Davidson holiday orchestra performance. Getting to see both of our daughters perform so spectacularly was awesome. After a few years of this, you kind of just expect it. However, it isn’t normal. There is a lot of effort that goes into building the kind of culture where excellence is normal. I don’t take that for granted and I am grateful to this program.</description>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="false">urn:uuid:ec5c7f96-0713-5bc8-a5a0-ed7c27e4625c</guid>
+      <gratitude:date>2026-12-10</gratitude:date>
+      <gratitude:visibility>public</gratitude:visibility>
+      <gratitude:scope>community</gratitude:scope>
+      <gratitude:place>Quarry Pointe</gratitude:place>
+      <gratitude:locality>Columbus</gratitude:locality>
+      <gratitude:region>Ohio</gratitude:region>
+    </item>
     <item>
       <title>Veterinarians</title>
       <description>Super grateful for VCA Mill Run: https://vcahospitals.com/mill-run. 
