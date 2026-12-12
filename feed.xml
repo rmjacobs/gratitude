@@ -8,10 +8,34 @@
     <link>https://gratitude.ryanjacobs.com/</link>
     <description>One public gratitude for my community, most days.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 23:13:45 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 17:29:04 -0500</lastBuildDate>
     <atom:link href="https://gratitude.ryanjacobs.com/feed.xml" rel="self" type="application/rss+xml"/>
     <gratitude:feedId>urn:uuid:4185b2db-f523-45ed-b011-f170547fa013</gratitude:feedId>
     <gratitude:license>CC BY 4.0</gratitude:license>
+    <item>
+      <title>Casual Conversations</title>
+      <description>Today, I had the occasion to have some nice casual conversation with complete strangers. I really enjoyed getting to chat with them about a bit more than the weather. It reminds me that everyone has their own story — and that life is a bit richer when we share our story with one another.</description>
+      <pubDate>Sat, 12 Dec 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="false">urn:uuid:6bd26a18-8bf1-5bd0-81e7-92231bd4ba5b</guid>
+      <gratitude:date>2026-12-12</gratitude:date>
+      <gratitude:visibility>public</gratitude:visibility>
+      <gratitude:scope>community</gratitude:scope>
+      <gratitude:place>Quarry Pointe</gratitude:place>
+      <gratitude:locality>Columbus</gratitude:locality>
+      <gratitude:region>Ohio</gratitude:region>
+    </item>
+    <item>
+      <title>Barbers</title>
+      <description>During COVID, I ended up buying a clipper set and basically cut my own hair for several years. I got pretty good at it. It’s pretty easy to give yourself a buzz cut. However, a really well-done, proper haircut that has a bit of style to it is nice. It can make you feel a little more upbeat and feeling a bit more put together. I appreciate those who know how to do this.</description>
+      <pubDate>Fri, 11 Dec 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="false">urn:uuid:835ba5e6-746c-5d8b-8542-43c20dc34c8c</guid>
+      <gratitude:date>2026-12-11</gratitude:date>
+      <gratitude:visibility>public</gratitude:visibility>
+      <gratitude:scope>community</gratitude:scope>
+      <gratitude:place>Quarry Pointe</gratitude:place>
+      <gratitude:locality>Columbus</gratitude:locality>
+      <gratitude:region>Ohio</gratitude:region>
+    </item>
     <item>
       <title>Hilliard Davidson Orchestra</title>
       <description>Tonight, my wife and I once again were treated to some really awesome music at the Hilliard Davidson holiday orchestra performance. Getting to see both of our daughters perform so spectacularly was awesome. After a few years of this, you kind of just expect it. However, it isn’t normal. There is a lot of effort that goes into building the kind of culture where excellence is normal. I don’t take that for granted and I am grateful to this program.</description>
