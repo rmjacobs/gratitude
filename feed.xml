@@ -8,10 +8,34 @@
     <link>https://gratitude.ryanjacobs.com/</link>
     <description>One public gratitude for my community, most days.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:12:53 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:37:41 -0500</lastBuildDate>
     <atom:link href="https://gratitude.ryanjacobs.com/feed.xml" rel="self" type="application/rss+xml"/>
     <gratitude:feedId>urn:uuid:4185b2db-f523-45ed-b011-f170547fa013</gratitude:feedId>
     <gratitude:license>CC BY 4.0</gratitude:license>
+    <item>
+      <title>Our Children’s Friends</title>
+      <description>Last night, we hosted a birthday party for our oldest daughter and there were so many good friends of hers over. All around a great group of kids that have fun with each other and are loyal to each other. What a blessing to for her to have them.</description>
+      <pubDate>Sat, 19 Dec 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="false">urn:uuid:fa4fe4b4-16e3-56d9-928b-e3d5a4a3bcea</guid>
+      <gratitude:date>2026-12-19</gratitude:date>
+      <gratitude:visibility>public</gratitude:visibility>
+      <gratitude:scope>community</gratitude:scope>
+      <gratitude:place>Quarry Pointe</gratitude:place>
+      <gratitude:locality>Columbus</gratitude:locality>
+      <gratitude:region>Ohio</gratitude:region>
+    </item>
+    <item>
+      <title>Exam week is complete</title>
+      <description>Exam weeks for the girls are always a little stressful. So when the week is over and the girls have pushed through, it is nice to be able to breathe a sigh of relief.</description>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="false">urn:uuid:ae58a51d-aedf-5b2d-a9f2-f379f89e804c</guid>
+      <gratitude:date>2026-12-18</gratitude:date>
+      <gratitude:visibility>public</gratitude:visibility>
+      <gratitude:scope>community</gratitude:scope>
+      <gratitude:place>Quarry Pointe</gratitude:place>
+      <gratitude:locality>Columbus</gratitude:locality>
+      <gratitude:region>Ohio</gratitude:region>
+    </item>
     <item>
       <title>Hilliard Share Closet</title>
       <description>Today, our daughter volunteered to help at the Hilliard Share Closet: https://www.hilliardfoodpantry.org/share-closet.html
