@@ -8,10 +8,46 @@
     <link>https://gratitude.ryanjacobs.com/</link>
     <description>One public gratitude for my community, most days.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 19:11:12 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:50:47 -0500</lastBuildDate>
     <atom:link href="https://gratitude.ryanjacobs.com/feed.xml" rel="self" type="application/rss+xml"/>
     <gratitude:feedId>urn:uuid:4185b2db-f523-45ed-b011-f170547fa013</gratitude:feedId>
     <gratitude:license>CC BY 4.0</gratitude:license>
+    <item>
+      <title>Understanding</title>
+      <description>I am grateful for when people are understanding when you aren’t able to do something the way you intended or need to change the cadence of doing something. When I started doing this gratitude journal with the public component, my goal was to share a daily item that I am thankful for in my community. I have started to realize that sometimes the public one is tricky, not because I don’t have things to be thankful for, but they aren’t always publicly shareable and I don’t want to force writing one. So with that, I am going to still post these, but it may not be daily.</description>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="false">urn:uuid:c75e3d69-8db4-5881-bc61-6990d636db07</guid>
+      <gratitude:date>2026-12-28</gratitude:date>
+      <gratitude:visibility>public</gratitude:visibility>
+      <gratitude:scope>community</gratitude:scope>
+      <gratitude:place>Quarry Pointe</gratitude:place>
+      <gratitude:locality>Columbus</gratitude:locality>
+      <gratitude:region>Ohio</gratitude:region>
+    </item>
+    <item>
+      <title>The Gum Tree</title>
+      <description>About a year or so ago, I happened to notice that one of our trees had used chewing gum stuck on it. Over the period of a few months, more gum appeared. It seems that a group of neighborhood kids were doing it. I suppose I could have become angry about it, but I didn’t for two reasons. The first is that the kids were clearly having fun with it and it wasn’t hurting me or the tree. The other reason is that if I yelled at them, I’d likely become a target for future antics. I’ve thought about cutting that branch down, but I’ve held off for now.</description>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="false">urn:uuid:14e1f58e-2a72-5b79-b033-babf77c3cd45</guid>
+      <gratitude:date>2026-12-27</gratitude:date>
+      <gratitude:visibility>public</gratitude:visibility>
+      <gratitude:scope>community</gratitude:scope>
+      <gratitude:place>Quarry Pointe</gratitude:place>
+      <gratitude:locality>Columbus</gratitude:locality>
+      <gratitude:region>Ohio</gratitude:region>
+    </item>
+    <item>
+      <title>Unusual Things</title>
+      <description>Today, I was thinking about some of the unusual things around Columbus that make it have more flavor. I could probably spend a lot of time on noting them. But a few examples are the Fields of Corn in the Dublin area, which are large concrete statues. Also, the bronze deer along the Scioto mile.</description>
+      <pubDate>Sat, 26 Dec 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="false">urn:uuid:94fa20fb-bfb7-54fd-8a08-6509047c232c</guid>
+      <gratitude:date>2026-12-26</gratitude:date>
+      <gratitude:visibility>public</gratitude:visibility>
+      <gratitude:scope>community</gratitude:scope>
+      <gratitude:place>Quarry Pointe</gratitude:place>
+      <gratitude:locality>Columbus</gratitude:locality>
+      <gratitude:region>Ohio</gratitude:region>
+    </item>
     <item>
       <title>A Savior is born</title>
       <description>Today, my family and I celebrate Christmas. The birth of our Lord and Savior. When I was younger, I always loved hearing the story of the birth of Christ. Now that I am older and have spent a lot more time reading the word and experiencing life, I appreciate it much more.</description>
